@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="22%" r="95%">
+      <stop offset="0" stop-color="#2A1F6B"/>
+      <stop offset="0.45" stop-color="#14112E"/>
+      <stop offset="1" stop-color="#0B0D14"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9B7CFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7DE6FF" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#7C5CFF" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="sq"><rect x="0" y="0" width="108" height="108" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#sq)">
+    <rect width="108" height="108" fill="url(#bg)"/>
+    <!-- glass sheen -->
+    <path d="M0 0 H108 V30 C70 44 34 44 0 34 Z" fill="#FFFFFF" opacity="0.05"/>
+  </g>
+  <!-- screen -->
+  <rect x="26" y="31" width="56" height="42" rx="12" fill="#0B0D14" fill-opacity="0.35" stroke="url(#ring)" stroke-width="5.5"/>
+  <!-- light -->
+  <circle cx="54" cy="52" r="17" fill="url(#glow)"/>
+  <path d="M54 39 C55.2 47.5 57.5 49.8 66 52 C57.5 54.2 55.2 56.5 54 65 C52.8 56.5 50.5 54.2 42 52 C50.5 49.8 52.8 47.5 54 39 Z" fill="#FFFFFF"/>
+  <!-- stand -->
+  <rect x="44" y="78.5" width="20" height="4" rx="2" fill="url(#ring)" opacity="0.9"/>
+</svg>
